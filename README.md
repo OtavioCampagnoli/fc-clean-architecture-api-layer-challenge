@@ -1,8 +1,8 @@
-# Clean Architecture - Use Case Challenge
+# Clean Architecture - Api layer challenge
 
 ## Sobre este Projeto
 
-Este repositório contém um desafio de implementação de Clean Architecture com foco em casos de uso (Use Cases) para gerenciamento de produtos, incluindo testes unitários e de integração.
+Este repositorio contém um desafio de implementação api layer seguindo os princípios de Clean Architecture. O objetivo é criar uma estrutura de código que seja fácil de manter, escalável e que proteja o domínio da aplicação.
 
 ## Pré-requisitos
 
@@ -22,7 +22,7 @@ npm test
 
 ## Desafio de Implementação
 
-O desafio consiste em implementar Use Cases para a entidade Product seguindo os princípios de Clean Architecture:
+- Criar uma API RESTful para gerenciar um recurso de produtos.
 
 - **Testes Unitários**: Validar a lógica de negócio isolada
 - **Testes de Integração**: Validar a comunicação entre camadas
